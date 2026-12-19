@@ -41,7 +41,7 @@ $(document).ready(function() {
 Nav Button
 *******************************************************************************************************************************/ 
 
-$(window).load(function() {
+$(window).on('load', function() {
 
 	$('.nav_slide_button').click(function() {
 		$('.pull').slideToggle();
@@ -52,7 +52,7 @@ $(window).load(function() {
 
 $(function() {
 
-	$('a[href*=#]:not([href=#])').click(function() {
+	$('a[href*="#"]:not([href="#"])').click(function() {
 		if (location.pathname.replace(/^\//, '') === this.pathname.replace(/^\//, '') && location.hostname === this.hostname) {
 
 			var target = $(this.hash);
@@ -80,7 +80,7 @@ document.querySelector("#nav-toggle").addEventListener("click", function() {
 Flexsliders
 *******************************************************************************************************************************/ 
 
-$(window).load(function() {
+$(window).on('load', function() {
 
 	$('#blogSlider').flexslider({
 		animation: "slide",
@@ -126,5 +126,13 @@ $(window).load(function() {
 		}
 	});
 
+});
+
+$(function() {
+	$('.rotate').textrotator({
+		animation: 'fade',
+		separator: ',',
+		speed: 2000
+	});
 });
 
