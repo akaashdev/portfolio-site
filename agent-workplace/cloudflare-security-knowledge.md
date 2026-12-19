@@ -75,7 +75,7 @@ not (
 ### D. Rate Limiting & Bots
 1. **Security -> Security rules -> Create rule -> Rate limiting rules:**
    - **If incoming requests match:** Hostname equals `akaash.dev` (or all incoming requests)
-   - **When rate exceeds:** `30` requests per `10 seconds` (counted by IP)
+   - **When rate exceeds:** `150` requests per `10 seconds` (counted by IP — a cold page load fetches ~47 assets)
    - **Then take action:** `Block` for `10 seconds`
 2. **Security -> Bots:** Enable **Bot Fight Mode**.
 3. **Security -> Settings:** Set **Security Level** to `Medium` (or `High` during attacks) and keep **Browser Integrity Check** `On`.

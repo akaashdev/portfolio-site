@@ -81,6 +81,9 @@ Flexsliders
 *******************************************************************************************************************************/ 
 
 $(window).on('load', function() {
+	if (!$.fn.flexslider) {
+		return;
+	}
 
 	$('#blogSlider').flexslider({
 		animation: "slide",
